@@ -17,6 +17,7 @@ De achtergrond verandert wanneer data van de bender (`data.bender`) anders is.
 
 Rechts is uitgedacht hoe het vechten werkt. Water > fire dus de persoon met fire heeft 10% minder attack & defence punten, etc.
 En hoe het gevecht werkt met de hp van degene die wordt aangevallen.
+> Had van Christopher 
 
 Idee met squad page: soort smash bros. Je kiest met wie je character is en er word random uitgekozen met wie je het gevecht aan gaat.
 
