@@ -13,6 +13,8 @@ Met die extra JSON functie bij de [whois.fdnd.nl](https://whois.fdnd.nl/admin/) 
 ![WhatsApp Image 2024-02-06 at 13 23 38 (2)](https://github.com/Anna-Kyra/connect-your-tribe-profile-card/assets/144000242/221097b8-7df6-4911-a63a-4779097935f5)
 
 De achtergrond verandert wanneer data van de bender (`data.bender`) anders is.
++ idee voor intro animatie
+
 Rechts is uitgedacht hoe het vechten werkt. Water > fire dus de persoon met fire heeft 10% minder attack & defence punten, etc.
 En hoe het gevecht werkt met de hp van degene die wordt aangevallen.
 
