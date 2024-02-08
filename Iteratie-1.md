@@ -42,5 +42,9 @@ De achtergrond verandert wanneer data van de bender (`data.bender`) anders is.
 # 3. Bouwen
 
 # 4. Integreren
+<img width="1680" alt="Scherm­afbeelding 2024-02-06 om 13 11 36" src="https://github.com/Anna-Kyra/connect-your-tribe-profile-card/assets/144000242/f9d513e0-7d64-457d-b2cd-b11921b56d85">
+
+De website staat live op cyclic.
+website link: https://jungle-green-brown-bear-belt.cyclic.app/
 
 # 5. Testen
