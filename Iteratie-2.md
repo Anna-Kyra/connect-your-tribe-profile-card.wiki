@@ -1,4 +1,12 @@
 # 1. Analyseren
+<img width="798" alt="Scherm­afbeelding 2024-02-08 om 13 18 28" src="https://github.com/Anna-Kyra/connect-your-tribe-profile-card/assets/144000242/771603f8-c1ce-4976-a059-368892bc2180">
+
+Mijn data op de [whois.nl](https://whois.fdnd.nl/admin/) website is ingevuld op dee admin pagina.
+
+### Custom
+<img width="798" alt="Scherm­afbeelding 2024-02-08 om 13 20 19" src="https://github.com/Anna-Kyra/connect-your-tribe-profile-card/assets/144000242/21f3891e-4cb4-47be-8e28-d52edac163b8">
+
+Heb het custom veld ingevuld in de API
 
 # 2. Ontwerpen
 ![WhatsApp Image 2024-02-06 at 13 23 37](https://github.com/Anna-Kyra/connect-your-tribe-profile-card/assets/144000242/a738a7e4-b67e-4d54-bc28-233fa6cb91a8)
