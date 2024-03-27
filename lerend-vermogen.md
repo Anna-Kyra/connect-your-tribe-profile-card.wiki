@@ -58,7 +58,12 @@ De popover schermen heeft hij in partials gezet, dit is handig om overzicht te h
       </div>
 ```
 
+Christopher heeft gebruik gemaakt van een `cqi` unit in css, die ik nog niet echt vaak eerder heb gezien.
+```CSS
+  width: 50cqi;
+```
+> cqi: 1% of a query container's inline size [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries)
 
-
-
+Christopher heeft op deze manier zijn wiki ingericht met dit project. Nice dat ie een after tought/conclusie aan het einde geeft.
+<img width="296" alt="Scherm­afbeelding 2024-03-27 om 23 35 41" src="https://github.com/Anna-Kyra/connect-your-tribe-profile-card/assets/144000242/5834f713-c7f4-449c-9da5-b2d5a2271189">
 
