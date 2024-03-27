@@ -50,6 +50,14 @@ Misha:
 
 ### Bevindingen
 
+Christopher maakt veel gebruik van popovers en deze zijn ook draggable!!
+De popover schermen heeft hij in partials gezet, dit is handig om overzicht te houden in je html.
+```HTML
+      <div draggable="true" popover="manual" id="personal" class="window_card" >
+        <%- include('./partials/window_personal', {window_personal: '',window_type:'personal'}) %> 
+      </div>
+```
+
 
 
 
