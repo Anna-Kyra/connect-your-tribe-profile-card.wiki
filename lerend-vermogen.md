@@ -35,6 +35,7 @@ Basically eerst de HTML en node code goed en werkent hebben en daarna pas met CS
 Hier ben ik nu mee bezig in sprint 9, werkt ook beter met de progressive enhancement.
 
 ## Code & design review (medestudenten + 2e jaars)
+### Issues gestuurd naar medestudenten
 Lisa:
 * [issue #1](https://github.com/lisavanmansom/connect-your-tribe-profile-card/issues/5)
 * [issue #2](https://github.com/lisavanmansom/connect-your-tribe-profile-card/issues/3)
@@ -46,6 +47,8 @@ Misha:
 * [issue #1](https://github.com/MisahSaid/connect-your-tribe-profile-card/issues/3)
 * [issue #2](https://github.com/MisahSaid/connect-your-tribe-profile-card/issues/5)
 * [issue #3](https://github.com/MisahSaid/connect-your-tribe-profile-card/issues/7)
+
+### 
 
 
 
