@@ -67,3 +67,9 @@ Christopher heeft gebruik gemaakt van een `cqi` unit in css, die ik nog niet ech
 Christopher heeft op deze manier zijn wiki ingericht met dit project. Nice dat ie een after tought/conclusie aan het einde geeft.
 <img width="296" alt="Scherm­afbeelding 2024-03-27 om 23 35 41" src="https://github.com/Anna-Kyra/connect-your-tribe-profile-card/assets/144000242/5834f713-c7f4-449c-9da5-b2d5a2271189">
 
+Lisa heeft clamp gebruikt met de width en daar was ik nog niet bekent mee
+```CSS
+  width: clamp(1rem, 65.789vw + 4.444rem, 1011.563rem);
+```
+> "The `clamp()` CSS function clamps a middle value within a range of values between a defined minimum bound and a maximum bound. The function takes three parameters: a minimum value, a preferred value, and a maximum allowed value."-[MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/clamp)
+
