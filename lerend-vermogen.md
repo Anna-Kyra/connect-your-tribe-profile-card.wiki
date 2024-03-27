@@ -48,7 +48,9 @@ Misha:
 * [issue #2](https://github.com/MisahSaid/connect-your-tribe-profile-card/issues/5)
 * [issue #3](https://github.com/MisahSaid/connect-your-tribe-profile-card/issues/7)
 
-### 
+### Bevindingen
+
+
 
 
 
